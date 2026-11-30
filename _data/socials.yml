@@ -8,3 +8,5 @@ rss_icon: true # comment this line to hide the RSS icon
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 # whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 github_username: milanbhan
+semanticscholar_id: 2212794108
+dblp_url: https://dblp.org/search?q=Milan%20Bhan
